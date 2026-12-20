@@ -59,6 +59,7 @@ A curated list of awesome software for macOS.
 ## Note
 * [Evernote](https://evernote.com/) - Evernote helps you capture and prioritize ideas, projects, and to-do lists, so nothing falls through the cracks.
 * [YouDao Cloud Note](https://note.youdao.com/) - A great note-taking app.
+* [ReMynd](https://remyndai.com/) - macOS desktop app that gives your computer local photographic memory for you and your AI agents, with local transcription and MCP support.
 
 ## ToDo
 * [2Do](http://www.2doapp.com/) - Nice todo app.
